@@ -12,7 +12,7 @@
 
    1. aria2（必须），我提供的附有配置文件的模板：[http://pan.baidu.com/s/1dD2GVtv](http://pan.baidu.com/s/1dD2GVtv)。
       
-      配置文件也可参考[下载环境准备#配置Aria2下载软件](https://github.com/Mapaler/PixivUserBatchDownload/wiki/%E4%B8%8B%E8%BD%BD%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87#%E9%85%8D%E7%BD%AEaria2%E4%B8%8B%E8%BD%BD%E8%BD%AF%E4%BB%B6)，ini文件对应的这个教程里的conf文件。
+      配置文件也可参考[下载环境准备#配置Aria2下载软件](%E4%B8%8B%E8%BD%BD%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87#%E9%85%8D%E7%BD%AEaria2%E4%B8%8B%E8%BD%BD%E8%BD%AF%E4%BB%B6)，ini文件对应的这个教程里的conf文件。
       
    2. [终端模拟器:Android Terminal Emulator](http://www.coolapk.com/apk/jackpal.androidterm) 或 [高级终端Termux](http://www.coolapk.com/apk/com.termux) 等终端（必须），本教程以前者做示例。
       
