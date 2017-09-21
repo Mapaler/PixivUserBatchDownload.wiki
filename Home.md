@@ -1,4 +1,5 @@
-P站画师个人作品批量下载工具 v5版 使用说明，按照顺序看
+#  使用说明
+适用于 P站画师个人作品批量下载工具 v5版，按照顺序看
 
 1. [下载环境准备](%E4%B8%8B%E8%BD%BD%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87) - 基本的软件配置
 2. [开始使用PUBD](%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) - 开始第一次下载
@@ -6,3 +7,30 @@ P站画师个人作品批量下载工具 v5版 使用说明，按照顺序看
 4. [自定义掩码介绍](%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A9%E7%A0%81) - 更多命名的选择
 5. [远程下载方式](%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD) - 在单位往家里下载
 6. [自己修改代码](%E8%87%AA%E6%94%B9%E4%BB%A3%E7%A0%81) - 一些冷门功能
+
+# 无法访问P站？
+2017年9月20日发现P站上不去了，添加如下条目至hosts文件。([如何修改Hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))
+```shell
+# P站开始
+210.129.120.43 pixiv.net
+210.129.120.41 www.pixiv.net
+210.129.120.44 touch.pixiv.net
+210.140.131.147 source.pixiv.net
+210.140.131.147 imgaz.pixiv.net
+210.129.120.41 app-api.pixiv.net
+210.129.120.43 oauth.secure.pixiv.net
+# 下面这三个目前好像还可以解析，暂时不用添加到hosts
+# 210.140.131.158 d.pixiv.org
+# 210.140.92.141 pixiv.pximg.net
+# 210.140.92.134 i.pximg.net
+# P站结束
+```
+以上域名可能有多个IP地址解析（多个服务器），可以按访问速度自行选择其他IP。
+
+## 域名IP查询网站
+你可以自己查询域名对应的其他IP，但不能用国内的IP查询，会返回错误结果。
+
+附上数个国外查询网站
+* http://ipaddress.com/
+* https://www.site24x7.com/find-ip-address-of-web-site.html
+* http://whois.domaintools.com/
