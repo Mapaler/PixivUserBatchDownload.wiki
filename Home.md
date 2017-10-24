@@ -12,16 +12,16 @@
 2017年9月20日发现P站上不去了，添加如下条目至hosts文件。([如何修改Hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))
 ```shell
 # P站开始
-210.129.120.43 pixiv.net
-210.129.120.41 www.pixiv.net
+210.129.120.44 pixiv.net
+210.129.120.43 www.pixiv.net
 210.129.120.44 touch.pixiv.net
-210.140.131.147 source.pixiv.net
-210.140.131.147 imgaz.pixiv.net
-210.129.120.41 app-api.pixiv.net
-210.129.120.43 oauth.secure.pixiv.net
+210.140.131.145 source.pixiv.net
+210.140.131.145 imgaz.pixiv.net
+210.129.120.43 app-api.pixiv.net
+210.129.120.41 oauth.secure.pixiv.net
 # 下面这三个目前好像还可以解析，暂时不用添加到hosts
-# 210.140.131.158 d.pixiv.org
-# 210.140.92.141 pixiv.pximg.net
+# 210.140.131.159 d.pixiv.org
+# 210.140.92.140 pixiv.pximg.net
 # 210.140.92.134 i.pximg.net
 # P站结束
 ```
