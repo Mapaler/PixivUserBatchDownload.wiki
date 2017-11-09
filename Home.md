@@ -1,5 +1,6 @@
 #  使用说明
-适用于 P站画师个人作品批量下载工具 v5版，按照顺序看
+适用于 P站画师个人作品批量下载工具 v5版，按照顺序看  
+**非常重要：** 墙内用户[请先添加hosts](#无法访问p站)
 
 1. [下载环境准备](%E4%B8%8B%E8%BD%BD%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87) - 基本的软件配置
 2. [开始使用PUBD](%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) - 开始第一次下载
@@ -9,7 +10,9 @@
 6. [自己修改代码](%E8%87%AA%E6%94%B9%E4%BB%A3%E7%A0%81) - 一些冷门功能
 
 # 无法访问P站？
-2017年9月20日发现P站上不去了，添加如下条目至hosts文件。([如何修改Hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))
+2017年9月20日发现P站上不去了，添加如下条目至hosts文件。([如何修改Hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
+需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上很多P站的hosts条目仅包含桌面版，导致无法登陆。尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接请完整添加如下hosts。
+
 ```shell
 # P站开始
 210.129.120.44 pixiv.net
