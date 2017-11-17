@@ -17,6 +17,7 @@
 # P站开始
 210.129.120.44 pixiv.net
 210.129.120.43 www.pixiv.net
+210.129.120.41 accounts.pixiv.net
 210.129.120.44 touch.pixiv.net
 210.140.131.145 source.pixiv.net
 210.140.131.145 imgaz.pixiv.net
