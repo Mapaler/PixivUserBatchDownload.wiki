@@ -28,8 +28,8 @@
 
 * 为了简单，我就按照aria2的官方教程的位置安装aria2。
 
-  使用ES文件浏览器，点击左上角汉堡菜单，然后选择“网络”-“远程管理器”，就可以打开一个FTP，快速用FTP软件上传文件了。（反过来也以下载文件到电脑上）<br>
-![图片](http://ww1.sinaimg.cn/large/6c84b2d6jw1eret66vcbbj21hc0u0792.jpg)
+  使用ES文件浏览器，点击左上角汉堡菜单，然后选择“网络”-“远程管理器”，就可以打开一个FTP，快速用FTP软件上传文件了。（反过来也以下载文件到电脑上）  
+![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/ESYuanChengGuanLi.jpg)
   
   *如果不想用ES，自己用U盘复制也可以。*
 
@@ -46,7 +46,7 @@
   rpc-listen-all=true
   ```
   
-  ![图片](http://ww3.sinaimg.cn/large/6c84b2d6jw1eret8eufbpj20iy0fjwky.jpg)
+  ![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/AndroidAria2File.jpg)
   
   我是将默认下载路径设置到了外置储存卡里。需要改变为其他，修改“dir=路径”。
 
@@ -83,24 +83,24 @@
   
   官方前两条的作用只是切换到aria2文件夹，我在最后加入了一条让aria2启动的命令，读取`aria2.conf`配置文件，这样就不用每次手动启动aria2了，并且所有的设置都可以通过修改`aria2.conf`配置文件来完成不需要重新修改初始命令。
   
-  ![图片](http://ww4.sinaimg.cn/large/6c84b2d6jw1eretcdnpc2j21hc0u00x3.jpg)
+  ![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/ChuShiMingLing1.jpg)
   
-  ![图片](http://ww1.sinaimg.cn/large/6c84b2d6jw1eretco93z2j21hc0u0jw1.jpg)
+  ![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/ChuShiMingLing2.jpg)
   
-  ![图片](http://ww4.sinaimg.cn/large/6c84b2d6jw1eretcxi7y1j21hc0u0q8x.jpg)
+  ![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/ChuShiMingLing3.jpg)
   
 * 点叉叉退出终端模拟器，重新打开终端模拟器，如果出现如下的界面就说明是搭建成功了。
   
-  ![图片](http://ww4.sinaimg.cn/large/6c84b2d6jw1eretd4q9xej21hc0u0gom.jpg)
+  ![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/successed.jpg)
   
 * 终端模拟器需要一直保持开启状态，按Home退到主页让它后台运行就可以了，电脑上打开Aria2 WebUI更改设置里的机顶盒IP，就能控制机顶盒下载东西了。
   
-  ![图片](http://ww3.sinaimg.cn/large/6c84b2d6gw1f2cbrm96waj20ds074jro.jpg)
+  ![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/webui1.jpg)
   
-  ![图片](http://ww4.sinaimg.cn/large/6c84b2d6gw1f2cbtibwu3j20gl0b7wff.jpg)
+  ![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/webui2.jpg)
   
 * 下次开机想启动Aria2，只需要启动终端模拟器就行了。
 
 ▼▼成功工作状态▼▼▼▼▼▼▼▼▼▼▼
 下图为用Aria2 WebUI添加了个BT种子下载任务，电视上是终端模拟器。
-![图片](http://ww2.sinaimg.cn/large/6c84b2d6jw1ereuf7hefhj21kw23uqi3.jpg)
+![图片](https://raw.githubusercontent.com/wiki/Mapaler/PixivUserBatchDownload/images/AndroidAria2/realdownload.jpg)
