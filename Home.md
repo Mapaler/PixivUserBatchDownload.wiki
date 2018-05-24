@@ -9,9 +9,9 @@
 1. [自己修改代码](%E8%87%AA%E6%94%B9%E4%BB%A3%E7%A0%81) - 一些冷门功能  
 
 ## 科学访问P站
-2017年9月20日发现P站上不去了，墙内用户不要在浏览器内使用全局代理。
+2017年9月20日发现P站上不去了。
 
->使用全局代理会导致无法连接在本地的Aria2。
+> 不要使用全局代理，**使用全局代理会导致无法连接在本地的Aria2**。
 
 添加如下条目至hosts文件。([如何修改Hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
 需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上很多P站的hosts条目仅包含桌面版，导致无法登陆。尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接请完整添加如下hosts。
