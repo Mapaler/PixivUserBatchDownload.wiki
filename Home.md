@@ -11,13 +11,14 @@
 ## 科学访问P站
 2017年9月20日发现P站上不去了。
 
-> 不要使用全局代理，**使用全局代理会导致无法连接在本地的Aria2**。  
-使用代理请在规则里排除`localhost`和`127.0.0.1`。  
-或者添加如下hosts，不使用代理也能访问P站。
+### 使用代理
+不要使用全局代理，**使用全局代理会导致无法连接在本地的Aria2**。  
+请在代理规则里排除`localhost`和`127.0.0.1`。
 
-添加如下条目至hosts文件。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
-需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上很多P站的hosts条目仅包含桌面版，导致无法登陆。尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接请完整添加如下hosts。
-
+### 不使用代理
+添加如下hosts，不使用代理也能访问P站。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
+需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上一些P站的hosts条目仅包含桌面版，导致无法登陆本程序。  
+验证方法：尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接说明hosts未能正确添加。
 ```shell
 # P站开始
 210.129.120.44 pixiv.net
@@ -34,7 +35,8 @@
 # 210.140.92.134 i.pximg.net
 # P站结束
 ```
-### 域名解析查询网站
+
+#### 域名解析查询网站
 以上域名可能有多个IP地址解析（多个服务器），可以按访问速度选择其他更快的IP。你可以自己查询域名对应的其他IP，但不能用国内的IP查询，因为会返回错误结果。
 
 附上数个国外查询网站
