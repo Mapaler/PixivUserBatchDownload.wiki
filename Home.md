@@ -11,11 +11,11 @@
 ## 科学访问P站
 2017年9月20日发现P站上不去了。
 
-### 使用代理
-不要使用全局代理，**使用全局代理会导致无法连接在本地的Aria2**。  
+* ### 使用代理的情况
+如果你使用代理访问P站，不要使用全局代理，**使用全局代理会导致无法连接本地路径的Aria2**。  
 请在代理规则里排除`localhost`和`127.0.0.1`。
 
-### 不使用代理
+* ### 不使用代理的情况
 添加如下hosts，不使用代理也能访问P站。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
 需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上一些P站的hosts条目仅包含桌面版，导致无法登陆本程序。  
 验证方法：尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接说明hosts未能正确添加。
