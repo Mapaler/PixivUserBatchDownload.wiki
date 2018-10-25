@@ -2,7 +2,8 @@
 ## 使用说明，按照顺序看
 1. [科学访问P站](#科学访问p站) -墙内用户必看
 1. [下载环境准备](%E4%B8%8B%E8%BD%BD%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87) - 基本的软件配置
-1. [开始使用PUBD](%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) - 开始第一次下载
+1. [选项窗口](%e9%80%89%e9%a1%b9%e7%aa%97%e5%8f%a3) - 下载前的设置准备
+1. [下载窗口](%e4%b8%8b%e8%bd%bd%e5%bd%93%e5%89%8d%e7%94%bb%e5%b8%88) - 开始第一次下载
 1. [掩码介绍](%E6%8E%A9%E7%A0%81) - 如何按照自己的喜好来命名
 1. [自定义掩码介绍](%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A9%E7%A0%81) - 更多命名的选择
 1. [下载过滤器介绍](%E4%B8%8B%E8%BD%BD%E8%BF%87%E6%BB%A4%E5%99%A8) - 如何在下载时排除某些插画
@@ -16,7 +17,8 @@
 请在代理规则里排除`localhost`和`127.0.0.1`。
 
 * ### 不使用代理的情况
-以前有添加hosts的方式，不使用代理也能访问P站，但是目前P站已彻底被墙本方法已失效。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
+**目前P站已彻底被墙本方法已失效**  
+以前有添加hosts的方式，不使用代理也能访问P站。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
 需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上一些P站的hosts条目仅包含桌面版，导致无法登陆本程序。  
 验证方法：尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接说明hosts未能正确添加。
 ```shell
