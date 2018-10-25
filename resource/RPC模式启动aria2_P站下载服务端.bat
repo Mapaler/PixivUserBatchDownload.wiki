@@ -1,1 +1,0 @@
-aria2c --conf-path="aria2_Pixiv.ini"
