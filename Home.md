@@ -19,15 +19,23 @@
 
 ## 科学访问P站
 
-* ### 使用代理的情况
-如果你使用代理访问P站，不要使用全局代理，**使用全局代理会导致无法连接本地路径的Aria2**。  
-请在代理规则里排除`localhost`和`127.0.0.1`。
+* ### 使用代理的方法
+  如果你使用浏览器代理扩展访问P站，推荐使用自动切换模式，并订阅规则列表(AutoProxy格式）  
+  `https://github.com/gfwlist/gfwlist/raw/master/gfwlist.txt`  
+  建议不要使用全局代理模式，**使用全局代理会导致无法连接本地路径的Aria2**。使用全局代理时请在代理规则里排除`localhost`和`127.0.0.1`。  
 
-* ### 不使用代理的情况
-**目前P站已彻底被墙本方法已失效**  
-以前有添加hosts的方式，不使用代理也能访问P站。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
-需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上一些P站的hosts条目仅包含桌面版，导致无法登陆本程序。  
-验证方法：尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接说明hosts未能正确添加。
+* ### nginx反向代理访问方法
+  **注：此方法为热心网友提供，本项目不对此方法提供技术支持与安全认证。** 
+  1. 从[这里](https://github.com/mashirozx/Pixiv-Nginx)下载已经配置好的nginx
+  1. 安装里面的ca证书，放在受信任的机构或者个人里
+  1. 将系统的hosts替换成里面的，并把`210.129.120.50   app-api.pixiv.net`改成`127.0.0.1  app-api.pixiv.net`
+  1. 启动nginx，然后就可以访问p站了。
+
+* ### 使用HOSTS的方法
+  **目前本方法已失效**  
+   以前有添加hosts的方式，不使用代理也能访问P站。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
+  需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上一些P站的hosts条目仅包含桌面版，导致无法登陆本程序。  
+  验证方法：尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接说明hosts未能正确添加。
 ```shell
 # P站开始
 210.129.120.44 pixiv.net
