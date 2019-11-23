@@ -1,32 +1,27 @@
 本文章发表于2015年4月23日，原始地址 http://cn.club.vmall.com/thread-3861317-1-1.html
 <hr>
-上一周买了个华为盒子M330，昨天回想起以前用过的aria2，发现有人用来搭建过NAS平台，于是今天回家也开始尝试。
+上一周买了个华为盒子 M330，昨天回想起以前用过的 aria2 ，发现有人用来搭建过 NAS 平台，于是今天回家也开始尝试。
 
-但是发现别人都是root后的，而华为盒子M330暂时没法root（我连两个公头的usb连接线都找不到），尝试宣告失败。
+但是发现别人都是 root 后的，而华为盒子 M330 暂时没法 root（我连两个公头的 usb 连接线都找不到），尝试宣告失败。
 
-于是我开始寻求其他解决办法，在官方的Readme中发现了“You don´t have to ´root´ your device to use aria2.”，心中又燃起了希望。
+于是我开始寻求其他解决办法，在官方的 Readme 中发现了“You don´t have to ´root´ your device to use aria2.”，心中又燃起了希望。
 
 经过不断尝试后终于成功，于是把流程整理一下后发布：
 
 * 以下为需要准备的软件
 
-   1. aria2（必须），我提供的附有配置文件的模板：[http://pan.baidu.com/s/1dD2GVtv](http://pan.baidu.com/s/1dD2GVtv)。
-      
+   1. aria2（必须），我提供的附有配置文件的模板：[http://pan.baidu.com/s/1dD2GVtv](http://pan.baidu.com/s/1dD2GVtv)。  
       配置文件也可参考[下载环境准备#配置Aria2下载软件](%E4%B8%8B%E8%BD%BD%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87#%E9%85%8D%E7%BD%AEaria2%E4%B8%8B%E8%BD%BD%E8%BD%AF%E4%BB%B6)，ini文件对应的这个教程里的conf文件。
-      
-   2. [终端模拟器:Android Terminal Emulator](http://www.coolapk.com/apk/jackpal.androidterm) 或 [高级终端Termux](http://www.coolapk.com/apk/com.termux) 等终端（必须），本教程以前者做示例。
-      
-   3. [ES文件浏览器](http://www.coolapk.com/apk/com.estrongs.android.pop)（推荐），可以开远程管理（FTP）方便的上传文件到盒子上，以及从盒子上下载到电脑。
-      
+   1. [终端模拟器:Android Terminal Emulator](http://www.coolapk.com/apk/jackpal.androidterm) 或 [高级终端Termux](http://www.coolapk.com/apk/com.termux) 等终端（必须），本教程以前者做示例。
+   1. [ES文件浏览器](http://www.coolapk.com/apk/com.estrongs.android.pop)（推荐），可以开远程管理（FTP）方便的上传文件到盒子上，以及从盒子上下载到电脑。  
       电脑端FTP软件推荐用[FileZilla](https://www.filezilla.cn/)
-      
-   4. Aria2 WebUI 等网页图形界面。
+   1. Aria2 WebUI 等网页图形界面。
 
-终端模拟器和ES文件浏览器可以通过U盘，或者是访问电脑共享安装到盒子。
+终端模拟器 和 ES文件浏览器 可以通过 U盘，或者是访问电脑共享安装到盒子。
 
 硬件需要键鼠一套，找个USB分线器接到盒子上吧，不然终端模拟器没法用的。
 
-* 为了简单，我就按照aria2的官方教程的位置安装aria2。
+* 为了简单，我就按照 aria2 的官方教程的位置安装 aria2。
 
   使用ES文件浏览器，点击左上角汉堡菜单，然后选择“网络”-“远程管理器”，就可以打开一个FTP，快速用FTP软件上传文件了。（反过来也以下载文件到电脑上）  
 ![图片](images/AndroidAria2/ESYuanChengGuanLi.jpg)
@@ -39,7 +34,7 @@
   
   不用模板的话，至少要保持配置文件中有如下几行：
   
-  ```
+  ```ini
   dir=/mnt/mmcblk1/mmcblk1p1/downloads
   enable-rpc=true
   rpc-allow-origin-all=true
@@ -54,7 +49,7 @@
   
 * 打开终端模拟器，依次输入如下三行命令（如果你之前不是放在/mnt/sdcard，那么请自行修改cat命令后的路径）
   
-  ```
+  ```shell
   mkdir /data/data/jackpal.androidterm/aria2
   cat /mnt/sdcard/aria2c > /data/data/jackpal.androidterm/aria2/aria2c
   chmod 744 /data/data/jackpal.androidterm/aria2/aria2c
@@ -63,7 +58,7 @@
   每条都注意一下是否有报错，我电视是老电视，根本看不清楚上面的字，第一条就是搞了好久才成功。
 * 终端模拟器打开首选项，在初始命令输入，如下命令并保存。（每个分号前是一条命令，与前一句语句需用分号隔开）
   
-  ```
+  ```shell
   export HOME=/data/data/jackpal.androidterm/aria2; cd $HOME;
   ```
 
@@ -71,13 +66,13 @@
 
   直接输入如下命令测试是否安装成功（查看版本号的命令）
   
-  ```
+  ```shell
   ./aria2c -v
   ```
   
   成功后，在初始命令后方再添加一句（见下方图片）
 
-  ```
+  ```shell
   ./aria2c --conf-path=/mnt/sdcard/aria2.conf;
   ```
   
@@ -101,6 +96,6 @@
   
 * 下次开机想启动Aria2，只需要启动终端模拟器就行了。
 
-▼▼成功工作状态▼▼▼▼▼▼▼▼▼▼▼
-下图为用Aria2 WebUI添加了个BT种子下载任务，电视上是终端模拟器。
+## 成功工作状态
+下图为用 Aria2 WebUI 添加了个BT种子下载任务，电视上是终端模拟器。  
 ![图片](images/AndroidAria2/realdownload.jpg)
