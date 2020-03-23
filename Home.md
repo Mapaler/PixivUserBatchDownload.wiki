@@ -10,9 +10,7 @@
 1. [远程下载方式](%E8%BF%9C%E7%A8%8B%E4%B8%8B%E8%BD%BD) - 在单位往家里下载
 1. [自己修改代码](%E8%87%AA%E6%94%B9%E4%BB%A3%E7%A0%81) - 一些冷门功能
 
-## 首次使用要点
-容易被用户忽略的地方：
-* 浏览器需要同时安装用户脚本和用户样式。
+## 首次使用容易被用户忽略的地方
 * 必须启动持续的Aria2-RPC服务。
 * 第一次使用脚本需要添加方案。
 * 进入下载窗口需要先点击“他的作品”获取数据。
@@ -30,33 +28,7 @@
   1. 安装里面的ca证书，放在受信任的机构或者个人里
   1. 将系统的hosts替换成里面的，并把`210.129.120.50   app-api.pixiv.net`改成`127.0.0.1  app-api.pixiv.net`
   1. 启动nginx，然后就可以访问p站了。
-
-* ### 使用HOSTS的方法
-  **目前本方法已失效**  
-   以前有添加hosts的方式，不使用代理也能访问P站。([如何修改hosts文件？](https://jingyan.baidu.com/article/b907e627d86be046e6891c41.html))  
-  需正常使用本程序一定要将P站手机APP使用到的域名解析添加进hosts，网上一些P站的hosts条目仅包含桌面版，导致无法登陆本程序。  
-  验证方法：尝试访问[app-api.pixiv.net](https://app-api.pixiv.net/)和[oauth.secure.pixiv.net](https://oauth.secure.pixiv.net/auth/token)这两个网址看是否有返回内容，如果不能连接说明hosts未能正确添加。
-```shell
-# P站开始
-210.129.120.44 pixiv.net
-210.129.120.43 www.pixiv.net
-210.129.120.41 accounts.pixiv.net
-210.129.120.44 touch.pixiv.net
-210.140.131.145 source.pixiv.net
-210.140.131.145 imgaz.pixiv.net
-210.129.120.43 app-api.pixiv.net
-210.129.120.41 oauth.secure.pixiv.net
-# 下面这三个目前好像还可以解析，暂时不用添加到hosts
-# 210.140.131.159 d.pixiv.org
-# 210.140.92.140 pixiv.pximg.net
-# 210.140.92.134 i.pximg.net
-# P站结束
-```
-
-#### 域名解析查询网站
-以上域名可能有多个IP地址解析（多个服务器），可以按访问速度选择其他更快的IP。你可以自己查询域名对应的其他IP，但不能用国内的IP查询，因为会返回错误结果。
-
-附上数个国外查询网站
-* http://ipaddress.com/
-* https://www.site24x7.com/find-ip-address-of-web-site.html
-* http://whois.domaintools.com/
+  #### 附上数个国外域名解析查询网站
+  * http://ipaddress.com/
+  * https://www.site24x7.com/find-ip-address-of-web-site.html
+  * http://whois.domaintools.com/
