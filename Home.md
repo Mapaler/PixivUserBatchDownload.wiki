@@ -36,3 +36,6 @@
   * http://ipaddress.com/
   * https://www.site24x7.com/find-ip-address-of-web-site.html
   * http://whois.domaintools.com/
+
+## Aria2 也使用代理访问来加速下载
+见 [Aria2通过代理下载](Aria2%e9%80%9a%e8%bf%87%e4%bb%a3%e7%90%86%e4%b8%8b%e8%bd%bd)
