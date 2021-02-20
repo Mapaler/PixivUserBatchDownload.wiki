@@ -1,0 +1,37 @@
+## 使用程序自动获取（仅 Windows 系统）
+1. 下载 [Pixiv 登陆重定向捕获程序](resource/Pixiv_Login_Redirect_Capture.zip)，解压后运行。
+1. 注册 pixiv 私有协议。  
+![访问官方登陆页面](./images/Login/exe_register.png)
+1. 在 PUBD 选项窗口内点击登录，访问官方登陆页面。  
+![访问官方登陆页面](./images/Login/visit_login_page.png)
+1. 按网页提示登陆，直到网页加载完毕。
+1. 选择使用该程序打开 pixiv 链接。
+	* ![][icon-firefox]火狐，点击“选择应用程序”，选择本程序打开链接  
+	![火狐，打开链接](./images/Login/exe_open_firefox.png)
+	* ![][icon-chrome]Chromium 系，选择打开本程序  
+	![Chrome，打开链接](./images/Login/exe_open_chrome.png)
+1. 稍等，程序启动后便会显示 APP 登陆链接。  
+![火狐，打开链接](./images/Login/exe_opened.png)
+1. 尽快复制粘贴到 PUBD 登陆窗口内，点击**登陆**。如果链接过期，登陆会出错。
+1. 如果不再使用，可以自行注销本程序对 pixiv 私有协议的绑定。
+
+## 手动获取
+1. 在 PUBD 选项窗口内点击登录，访问官方登陆页面。  
+![访问官方登陆页面](./images/Login/visit_login_page.png)
+1. 切换到新打开的登陆窗口，按 **F12** 打开开发者工具，或者从浏览器菜单打开。
+1. 切换到 **网络/Network** 选项卡
+	* ![][icon-firefox]火狐，选择筛选 **HTML**  
+	![火狐，选择HTML](./images/Login/network_firefox.png)
+	* ![][icon-chrome]Chromium 系，选择筛选 **文档/DOC**  
+	![Chrome，选择DOC](./images/Login/network_chrome.png)
+1. 按网页提示登陆，直到网页加载完毕。
+1. 查看最后一个访问网址的 **响应头/Response Headers** 内的 **Location**
+	* ![][icon-firefox]火狐，选择筛选 **HTML**  
+	![火狐，找到重定向地址](./images/Login/Response_Headers_firefox.png)
+	* ![][icon-chrome]Chromium 系，选择筛选 **文档/DOC**  
+	![Chrome，找到重定向地址](./images/Login/Response_Headers_chrome.png)
+1. 得到类似`pixiv://account/login?code=xxxxxx&via=login`的地址。
+1. 尽快复制粘贴到 PUBD 登陆窗口内，点击**登陆**。如果链接过期，登陆会出错。
+
+[icon-firefox]: https://www.mozilla.org/media/img/favicons/firefox/browser/favicon.f093404c0135.ico
+[icon-chrome]: http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif
