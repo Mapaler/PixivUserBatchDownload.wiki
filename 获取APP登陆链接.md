@@ -1,4 +1,7 @@
-## 使用程序自动获取（仅 Windows 系统）
+* [自动获取链接](#使用程序自动获取)
+* [手动获取链接](#手动获取)
+## 使用程序自动获取
+> 由于我的水平就这么点，目前仅用 C# 写了一个 Windows 系统的程序。欢迎其他跨平台大佬编写其他系统的程序。
 1. 下载 [Pixiv 登陆重定向捕获程序](resource/Pixiv_Login_Redirect_Capture.zip)，解压后运行。
 1. 注册 pixiv 私有协议。  
 ![访问官方登陆页面](./images/Login/exe_register.png)
