@@ -1,8 +1,11 @@
 本项目以节省流量费用为目标，因此教程默认给出的 Aria2 配置，是直接连接P站下载的（因为 pximg.net 域名当时还没被墙）。  
-如果希望使用代理为 Aria2 加速，那么可以主动为 Aria2 添加代理设置。
-
-在 Aria2 配置文件`aria2_Pixiv.ini`中添加 Aria2 的**全局**下载代理设置，或者从 v5.16 开始已经可以直接将代理写在下载方案中，就只针对 PUBD 添加的下载生效。  
+如果希望使用代理为 Aria2 加速，那么可以主动为 Aria2 添加代理设置。  
 **注意：目前版本 Aria2 仅支持 http、https、ftp 代理，不支持 socks 代理。** 
+
+从 PUBD v5.16 开始，可以直接将代理写在下载方案中，此处只针对 PUBD 添加的下载生效。  
+![pubd代理设置](images/Proxy/pubd-setting.webp)  
+
+也可在 Aria2 配置文件`aria2_Pixiv.ini`中添加 Aria2 的全局下载代理设置。
 
 ```ini
 # 输入代理服务器地址，格式为 [http://][USER:PASSWORD@]HOST[:PORT]
