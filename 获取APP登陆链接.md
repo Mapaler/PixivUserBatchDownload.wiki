@@ -9,10 +9,24 @@
 ![访问官方登陆页面](images/Login/visit_login_page.png)
 1. 按网页提示登陆，直到网页加载完毕。
 1. 选择使用该程序打开 pixiv 链接。
-	* ![][icon-firefox]火狐，点击“选择应用程序”，选择本程序打开链接  
+	<details>
+	<summary>
+	
+	![][icon-firefox]火狐</summary>
+
+	点击“选择应用程序”，选择本程序打开链接  
 	![火狐，打开链接](images/Login/exe_open_firefox.png)
-	* ![][icon-chrome]Chromium 系，选择打开本程序  
+	</details>
+	<details>
+	<summary>
+
+	![][icon-chrome]Chrome/Edge 等 Chromium系
+	</summary>
+
+	选择打开本程序  
 	![Chrome，打开链接](images/Login/exe_open_chrome.png)
+	</details>
+
 1. 稍等，程序启动后便会显示 APP 登陆链接。  
 ![火狐，打开链接](images/Login/exe_opened.png)
 1. 尽快复制粘贴到 PUBD 登陆窗口内，点击**登陆**。如果链接过期，登陆会出错。
@@ -37,4 +51,4 @@
 1. 尽快复制粘贴到 PUBD 登陆窗口内，点击**登陆**。如果链接过期，登陆会出错。
 
 [icon-firefox]: https://www.mozilla.org/media/img/favicons/firefox/browser/favicon.f093404c0135.ico
-[icon-chrome]: http://www.chromium.org/_/rsrc/1438879449147/config/customLogo.gif
+[icon-chrome]: https://www.chromium.org/_assets/customLogo.png

@@ -21,8 +21,11 @@ all-proxy-passwd=<PASSWD>
 > 更多 Aria2 代理相关选项请访问 https://aria2.github.io/manual/en/html/aria2c.html#http-ftp-sftp-options
 
 ## 常见本地代理端口
+<details>
+<summary>ShadowSocks</summary>
+
 ### ShadowSocks
-Shadowsocks 系软件 http 代理端口与其 socks 代理端口一致。
+Shadowsocks http 代理端口与其 socks 代理端口一致。
 
 设置端口：右键菜单 -> 服务器 -> 编辑服务器 -> 代理端口  
 ![ss代理端口设置](images/Proxy/shadowsocks.webp)  
@@ -31,6 +34,12 @@ Shadowsocks 系软件 http 代理端口与其 socks 代理端口一致。
 设置端口：右键菜单 -> 更多 -> 选项设置 -> 本地端口  
 ![ssr代理端口设置](images/Proxy/shadowsocksr.webp)  
 如该图的代理就为 `http://127.0.0.1:1082`，如果设置了用户名和密码就是`http://用户名:密码@127.0.0.1:1082`
+
+</details>
+
+<details>
+<summary>V2Ray</summary>
+
 ### V2Ray
 自行配置 V2Ray-core 时，可以自行在`inbounds`内增加一个 http 的入站协议，自行指定端口。
 ```json
@@ -63,3 +72,16 @@ V2RayN 默认 http 代理端口为其 socks 代理端口+1。
 之后也可以通过主界面下方的状态栏看到  
 ![v2rayn代理端口设置2](images/Proxy/v2rayn2.webp)  
 如该设置的代理就为 `http://127.0.0.1:1085`
+
+</details>
+
+<details>
+<summary>Clash</summary>
+
+### Clash
+Clash http 代理端口与其 socks 代理端口一致。  
+设置端口：General -> Port  
+![Clash代理端口设置](images/Proxy/clash.webp)  
+如该图的代理就为 `http://127.0.0.1:7890`
+
+</details>
