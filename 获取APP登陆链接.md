@@ -37,16 +37,42 @@
 ![访问官方登陆页面](images/Login/visit_login_page.png)
 1. 切换到新打开的登陆窗口，按 **F12** 打开开发者工具，或者从浏览器菜单打开。
 1. 切换到 **网络/Network** 选项卡
-	* ![][icon-firefox]火狐，选择筛选 **HTML**  
+	<details>
+	<summary>
+	
+	![][icon-firefox]火狐</summary>
+
+	选择筛选 **HTML**  
 	![火狐，选择HTML](images/Login/network_firefox.png)
-	* ![][icon-chrome]Chromium 系，选择筛选 **文档/DOC**  
+	</details>
+	<details>
+	<summary>
+
+	![][icon-chrome]Chrome/Edge 等 Chromium系
+	</summary>
+
+	选择筛选 **文档/DOC**  
 	![Chrome，选择DOC](images/Login/network_chrome.png)
+	</details>
 1. 按网页提示登陆，直到网页加载完毕。
 1. 查看最后一个访问网址的 **响应头/Response Headers** 内的 **Location**
-	* ![][icon-firefox]火狐，选择筛选 **HTML**  
+	<details>
+	<summary>
+	
+	![][icon-firefox]火狐</summary>
+
+	选择筛选 **HTML**  
 	![火狐，找到重定向地址](images/Login/Response_Headers_firefox.png)
-	* ![][icon-chrome]Chromium 系，选择筛选 **文档/DOC**  
+	</details>
+	<details>
+	<summary>
+
+	![][icon-chrome]Chrome/Edge 等 Chromium系
+	</summary>
+
+	选择筛选 **文档/DOC**  
 	![Chrome，找到重定向地址](images/Login/Response_Headers_chrome.png)
+	</details>
 1. 得到类似`pixiv://account/login?code=xxxxxx&via=login`的地址。
 1. 尽快复制粘贴到 PUBD 登陆窗口内，点击**登陆**。如果链接过期，登陆会出错。
 
